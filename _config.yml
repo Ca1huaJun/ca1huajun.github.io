@@ -1,32 +1,30 @@
-# Identity: edit this section first. Empty social fields are hidden.
-locale: en-US
-title: Academic Homepage
+# Public profile
+locale: zh-CN
+title: "ChenXi"
 title_separator: "·"
-name: &name "Your Name"
-description: "Research, publications, projects, and notes from Your Name."
-# Leave these unset for GitHub Pages auto-discovery, or set explicit values.
-url: # https://your-username.github.io (no trailing slash)
-baseurl: # "" for username.github.io; /repository-name for a project site
-repository: # your-username/your-repository
+name: &name "ChenXi"
+description: "ChenXi 的个人主页，记录项目、学习笔记和近况。"
+url: "https://ca1huajun.github.io"
+baseurl: ""
+repository: Ca1huaJun/ca1huajun.github.io
 author:
   name: *name
-  name_zh: "你的名字"
-  avatar: placeholders/avatar.svg # relative to images/
-  bio: "Researcher · Your research area"
-  location: "City, Country"
-  email: "name@example.com"
-  uri: # full URL
-  pronouns:
-  twitter: "your_username" # replace with your username
-  googlescholar: "https://scholar.google.com/citations?user=YOUR_SCHOLAR_ID" # full profile URL
-  github: "your-github-username" # replace with your username
-  orcid:
-  linkedin: # username
-  XiaoHongShu: # full RedNote profile URL
-  WeChat: # image filename relative to images/
+  github: Ca1huaJun
+  avatar: "https://avatars.githubusercontent.com/u/259525240?v=4"
+  intro_zh: "欢迎来到我的个人主页！我会在这里分享项目和学习笔记。想看看我最近在做什么，也可以去我的 GitHub 逛逛。"
+  intro_en: "Welcome! This is where I share my projects and study notes. You can also find my latest work on GitHub."
+  email:
+  googlescholar:
+  cv:
 
-# Rendering and defaults. Homepage content lives in _data/.
-timezone: Etc/UTC
+# Replace the WowPage demo data in _data before enabling a section.
+sections:
+  experience: false
+  publications: false
+  awards: false
+
+# Jekyll settings
+timezone: Asia/Shanghai
 future: false
 markdown: kramdown
 highlighter: rouge
@@ -45,10 +43,9 @@ comments:
 analytics:
   provider: false
 atom_feed:
-  hide: false
-include:
-  - _pages
+  hide: true
 exclude:
+  - _pages
   - .github
   - .bundle
   - .sass-cache
